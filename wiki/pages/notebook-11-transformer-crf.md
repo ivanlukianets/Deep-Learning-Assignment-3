@@ -8,7 +8,7 @@ sources: ["[[src-assignment-4-spec]]"]
 
 # Notebook 11: transformer + CRF with an auxiliary ORG/PER head
 
-`notebooks/11_bert_crf_multitask.ipynb` (Assignment #4). **The copy in the repo has no cell outputs, and `artifacts/` has no run folder for it, so no results are recorded here.** Whether it was run on Colab is unknown ([[open-questions]]).
+`assignment_4/11_bert_crf_multitask.ipynb` (Assignment #4). **The copy in the repo has no cell outputs, and `artifacts/` has no run folder for it, so no results are recorded here.** Whether it was run on Colab is unknown ([[open-questions]]).
 
 **Data:** `dataset_v3/` from [[notebook-10-preprocessing-v3]]; gold and test raw.
 

@@ -8,7 +8,7 @@ sources: []
 
 # Notebook 10: preprocessing v3
 
-`notebooks/10_preprocessing_v3.ipynb`. Builds `artifacts/dataset_v3/` from raw `uk_geo_dataset.csv`, a ru sample and NER-UK 2.0 ([[ner-uk-external-dataset]]). Does not need `train_v2.parquet`. Gold and test are saved unchanged and used only for plots. All numbers below are outputs of a full run saved in the notebook.
+`assignment_4/10_preprocessing_v3.ipynb`. Builds `artifacts/dataset_v3/` from raw `uk_geo_dataset.csv`, a ru sample and NER-UK 2.0 ([[ner-uk-external-dataset]]). Does not need `train_v2.parquet`. Gold and test are saved unchanged and used only for plots. All numbers below are outputs of a full run saved in the notebook.
 
 **Cleaning (train only; val gets the same text and label fixes, but no rows are removed)**
 

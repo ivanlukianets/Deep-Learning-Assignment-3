@@ -11,7 +11,7 @@ sources: []
 A working session (human + Claude), not a file: no raw copy in `raw/`. Scope: read notebook 08 and its error table, load the train/gold/test data, audit the silver labels, compare with NER-UK.
 
 **What was done**
-- Read `notebooks/08_fasttext_bigru_crf.ipynb` (outputs only; nothing re-run) and its gold error table. → [[notebook-08-fasttext-bigru-crf]]
+- Read `assignment_3/08_fasttext_bigru_crf.ipynb` (outputs only; nothing re-run) and its gold error table. → [[notebook-08-fasttext-bigru-crf]]
 - Downloaded `train_v2.parquet` (146 MB), `labeling_sample.csv` (15 KB), `test.csv` (346 KB) from Google Drive into `data/raw/`, and NER-UK 2.0 from Hugging Face into `data/external/`.
 - Read all 26 gold texts to infer the annotation convention. → [[gold-annotation-convention]]
 - Counted country share, ORG/LOC overlap, quoted-city forms and per-word LOC rates in train; compared with NER-UK; read the contexts of `Місяць`. → [[silver-train-audit]], [[ner-uk-external-dataset]]

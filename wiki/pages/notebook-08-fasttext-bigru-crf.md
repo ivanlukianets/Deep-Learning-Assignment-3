@@ -8,7 +8,7 @@ sources: ["[[src-error-analysis-session-2026-11-24]]"]
 
 # Notebook 08: fastText + BiGRU + CRF + case
 
-`notebooks/08_fasttext_bigru_crf.ipynb`. Word-level tagger (BIO over LOC only), trained on `train_v2.parquet`.
+`assignment_3/08_fasttext_bigru_crf.ipynb`. Word-level tagger (BIO over LOC only), trained on `train_v2.parquet`.
 
 **Setup:** pretrained fastText `cc.uk.300` (cased, fine-tuned at 0.1× lr) + 5-class case embedding → 2-layer BiGRU → emissions → self-written CRF (Viterbi). AdamW lr 2e-3, batch 256, early stopping on **val** F1 (silver), patience 2. Train 600k sentences (uk 500k, ru 100k). Only `loc_markers` are used; ORG and PER spans become `O`.
 

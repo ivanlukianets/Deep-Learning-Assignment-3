@@ -1,7 +1,7 @@
 [project]
 name = "lab-3"
 version = "0.1.0"
-description = "Add your description here"
+description = "KSE AI301 Deep Learning: location NER on Ukrainian Telegram posts (assignments 3 and 4)"
 readme = "README.md"
 authors = [
     { name = "tbaraniuk", email = "baraniuktaras098@gmail.com" }
@@ -16,13 +16,6 @@ dependencies = [
     "pymorphy3-dicts-uk>=2.4.1.1.1663094765",
     "seaborn>=0.13.2",
 ]
-
-[project.scripts]
-lab-3 = "lab_3:main"
-
-[build-system]
-requires = ["uv_build>=0.12.18,<0.13.0"]
-build-backend = "uv_build"
 
 [dependency-groups]
 dev = [
