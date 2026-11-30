@@ -1,6 +1,6 @@
 # Labeling guideline: locations in Telegram posts
 
-Used to label scraped Telegram posts (notebook 17) with an LLM, in the same convention as the competition's
+Used to label scraped Telegram posts (see the README, *Telegram data*) with an LLM, in the same convention as the competition's
 `labeling_sample` (gold). The rules come from the competition description and from reading the 26 gold posts; the
 examples below are invented, none is taken from gold or test.
 

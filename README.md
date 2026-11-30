@@ -4,7 +4,7 @@ Kaggle in-class competition [KSE UA Location Extraction 2026](https://www.kaggle
 extract every location from Ukrainian and Russian Telegram posts, exactly as written in the text.
 The metric is micro F1 over sets of normalized location strings.
 
-Kaggle team: "ЛенінськоКомуністичні елементи" · Ivan, Mykola, Taras
+Kaggle team: "ЛенінськоКомуністичні елементи" · Ivan, Mykola, Taras · **2nd place on the private leaderboard (0.74000)**
 
 | Folder | What | Report |
 |---|---|---|
