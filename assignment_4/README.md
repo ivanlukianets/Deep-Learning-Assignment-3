@@ -305,17 +305,9 @@ Runs of notebook 13 are in section 2.
 
 ## 6. Use of AI tools
 
-As the assignment requires, all AI use is listed here; every team member can explain the code of their notebooks.
+We used Claude Code (Claude Opus) for coding, analysis and this report. The full transcript of the session is here:
+[Claude Code transcript (Google Drive)](https://drive.google.com/file/d/14LM-Xvl-vTnZhLkShGOc0LWmVLbZ6k1R/view?usp=drive_link).
 
-- **Claude Code (Claude Opus), in this repository, by Ivan:** planning, writing and debugging notebooks 19–21 and the
-  data-collection code, the analysis of results (holdout vs LB correlation, the break-even rule, the country probe),
-  choosing submissions, and drafting this report. The session transcripts are kept by Claude Code
-  (`~/.claude/projects/`) and are available on request at the defense.
-- **LLM labelers (training data):** Claude (default model) and Claude Haiku, through chats and subagents, for every
-  label version; Gemini and ChatGPT for part of rounds 3–4; a friend's AI agents for round 5 (later relabeled). The
-  prompt is an instruction line, the guideline ([v1](labeling_guideline.md), [v2](labeling_guideline_v2.md)) and the
-  posts as `<post id="N">…</post>`; the answer is one JSON line per post, `{"id": N, "locations": [...]}`. Prompt and
-  answer files are kept in the shared Drive folder (`data/labeling/`, not committed: they contain scraped texts).
-  Test posts and gold answers were never put into a prompt.
-- **What AI did not do:** label test data, choose the final submissions without the team, or replace our own
-  understanding of the code.
+The training data was labeled with LLMs: Claude and Claude Haiku (Gemini and ChatGPT for part of rounds 3–4),
+following [`labeling_guideline.md`](labeling_guideline.md) and [`labeling_guideline_v2.md`](labeling_guideline_v2.md).
+Test posts and gold answers were never put into a prompt.
